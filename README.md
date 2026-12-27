@@ -19,7 +19,7 @@ You don't have to install streamripper first. If the script can't find it, it op
 ## Quick start
 
 ```bash
-git clone https://github.com/favidei/win-radio-master.git
+git clone https://github.com/favigate/win-radio-master.git
 cd win-radio-master
 ```
 
